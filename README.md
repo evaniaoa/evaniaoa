@@ -1,16 +1,19 @@
-## Hi there 👋
-
-<!--
-**evaniaoa/evaniaoa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hi, I'm Evania👋
+A CS Student at KNUST, Ghana with keen interests in Artificial Intelligence And Data Science.
+I build real-world applications and i'm passionate about solving practical problems with code!
+---
+## 🛠️ Tech Stack
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/-Express-000000?style=flat&logo=express&logoColor=white)
+![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+---
+## 🚀 Projects
+[EaziPay](https://github.com/evaniaoa/EaziPay) | A Point of Sale system with Paystack payment integration | Node.js, Express, SQLite, Vanilla JS
+---
+## 📫 Contact
+GitHub: [@evaniaoa](https://github.com/evaniaoa)
+---
+*Currently Studying · Always building!
